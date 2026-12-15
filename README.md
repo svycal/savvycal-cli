@@ -19,13 +19,13 @@ brew install svycal/tap/savvycal
 ### Install script (macOS and Linux)
 
 ```bash
-curl -fsSL https://github.com/svycal/savvycal-cli/releases/latest/download/install.sh | sh
+curl -fsSL https://savvycal.com/cli/install.sh | sh
 ```
 
 The script downloads the latest release for your OS and architecture, checks it against the release's `checksums.txt`, and installs `savvycal` to `/usr/local/bin` when that's writable, or to `~/.local/bin` otherwise. Set `SAVVYCAL_INSTALL_DIR` to install somewhere else:
 
 ```bash
-curl -fsSL https://github.com/svycal/savvycal-cli/releases/latest/download/install.sh | SAVVYCAL_INSTALL_DIR="$HOME/bin" sh
+curl -fsSL https://savvycal.com/cli/install.sh | SAVVYCAL_INSTALL_DIR="$HOME/bin" sh
 ```
 
 ### Windows
